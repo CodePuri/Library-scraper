@@ -1,0 +1,47 @@
+{
+  "sources": [
+    {"id": "shadcn-ui", "name": "ShadCN UI", "adapter": "web_crawlee", "url": "https://ui.shadcn.com", "category": "component_library", "tags": ["react", "tailwind", "shadcn", "components"], "max_pages": 8, "priority": 10},
+    {"id": "heroui", "name": "HeroUI", "adapter": "web_crawlee", "url": "https://heroui.com", "category": "component_library", "tags": ["react", "tailwind", "aria", "components"], "max_pages": 8, "priority": 20},
+    {"id": "mui", "name": "MUI", "adapter": "web_crawlee", "url": "https://mui.com", "category": "component_library", "tags": ["react", "material", "components"], "max_pages": 8, "priority": 30},
+    {"id": "mantine", "name": "Mantine", "adapter": "web_crawlee", "url": "https://mantine.dev", "category": "component_library", "tags": ["react", "hooks", "components"], "max_pages": 8, "priority": 40},
+    {"id": "chakra-ui", "name": "Chakra UI", "adapter": "web_crawlee", "url": "https://chakra-ui.com", "category": "component_library", "tags": ["react", "accessibility", "components"], "max_pages": 8, "priority": 50},
+    {"id": "radix-ui", "name": "Radix UI", "adapter": "web_crawlee", "url": "https://www.radix-ui.com", "category": "component_library", "tags": ["react", "primitives", "accessibility"], "max_pages": 8, "priority": 60},
+    {"id": "daisyui", "name": "DaisyUI", "adapter": "web_crawlee", "url": "https://daisyui.com", "category": "component_library", "tags": ["tailwind", "themes", "components"], "max_pages": 8, "priority": 70},
+    {"id": "ant-design", "name": "Ant Design", "adapter": "web_crawlee", "url": "https://ant.design", "category": "component_library", "tags": ["react", "enterprise", "components"], "max_pages": 8, "priority": 80},
+    {"id": "flowbite", "name": "Flowbite", "adapter": "web_crawlee", "url": "https://flowbite.com", "category": "component_library", "tags": ["tailwind", "blocks", "components"], "max_pages": 8, "priority": 90},
+
+    {"id": "aceternity-ui", "name": "Aceternity UI", "adapter": "web_crawlee", "url": "https://ui.aceternity.com", "category": "motion_library", "tags": ["react", "motion", "tailwind", "landing"], "max_pages": 8, "priority": 100},
+    {"id": "magic-ui", "name": "Magic UI", "adapter": "web_crawlee", "url": "https://magicui.design", "category": "motion_library", "tags": ["react", "motion", "tailwind", "components"], "max_pages": 8, "priority": 110},
+    {"id": "react-bits", "name": "React Bits", "adapter": "web_crawlee", "url": "https://reactbits.dev", "category": "motion_library", "tags": ["react", "animated", "interactive"], "max_pages": 8, "priority": 120},
+    {"id": "motion-primitives", "name": "Motion Primitives", "adapter": "web_crawlee", "url": "https://motion-primitives.com", "category": "motion_library", "tags": ["framer-motion", "shadcn", "animation"], "max_pages": 8, "priority": 130},
+    {"id": "motion-dev", "name": "Motion.dev", "adapter": "web_crawlee", "url": "https://motion.dev", "category": "motion_library", "tags": ["motion", "animation", "react"], "max_pages": 8, "priority": 140},
+    {"id": "animate-ui", "name": "Animate UI", "adapter": "web_crawlee", "url": "https://animate-ui.com", "category": "motion_library", "tags": ["animation", "react", "shadcn"], "max_pages": 8, "priority": 150},
+    {"id": "mvpblocks", "name": "MVPBlocks", "adapter": "web_crawlee", "url": "https://mvpblocks.co", "category": "motion_library", "tags": ["nextjs", "tailwind", "framer-motion"], "max_pages": 8, "priority": 160},
+
+    {"id": "21st-dev", "name": "21st Dev", "adapter": "web_crawlee", "url": "https://21st.dev", "category": "block_library", "tags": ["react", "nextjs", "community", "blocks"], "max_pages": 8, "priority": 170},
+    {"id": "shadcnblocks", "name": "ShadcnBlocks", "adapter": "web_crawlee", "url": "https://www.shadcnblocks.com", "category": "block_library", "tags": ["shadcn", "tailwind", "blocks"], "max_pages": 8, "priority": 180},
+    {"id": "hyperui", "name": "HyperUI", "adapter": "web_crawlee", "url": "https://hyperui.dev/components/marketing", "category": "block_library", "tags": ["tailwind", "marketing", "blocks"], "max_pages": 8, "priority": 190},
+    {"id": "tailwind-plus", "name": "Tailwind Plus", "adapter": "web_crawlee", "url": "https://tailwindcss.com/plus", "category": "block_library", "tags": ["tailwind", "official", "blocks"], "max_pages": 8, "priority": 200},
+    {"id": "cruip-origin-ui", "name": "Cruip / Origin UI", "adapter": "web_crawlee", "url": "https://cruip.com", "category": "block_library", "tags": ["tailwind", "templates", "blocks"], "max_pages": 8, "priority": 210},
+    {"id": "codyhouse", "name": "CodyHouse", "adapter": "web_crawlee", "url": "https://codyhouse.co/ds/components", "category": "block_library", "tags": ["components", "design-system", "blocks"], "max_pages": 8, "priority": 220},
+    {"id": "uiverse", "name": "Uiverse", "adapter": "web_crawlee", "url": "https://uiverse.io", "category": "block_library", "tags": ["css", "tailwind", "react", "elements"], "max_pages": 8, "priority": 230},
+    {"id": "tailark", "name": "Tailark", "adapter": "web_crawlee", "url": "https://tailark.com", "category": "block_library", "tags": ["shadcn", "tailwind", "landing"], "max_pages": 8, "priority": 240},
+    {"id": "registry-directory", "name": "Registry.directory", "adapter": "web_crawlee", "url": "https://registry.directory", "category": "block_library", "tags": ["shadcn", "registry", "templates"], "max_pages": 8, "priority": 250},
+    {"id": "framer-templates", "name": "Framer Templates", "adapter": "web_crawlee", "url": "https://www.framer.com/marketplace/search/?q=landing&type=template", "category": "block_library", "tags": ["framer", "templates", "landing"], "max_pages": 8, "priority": 260},
+
+    {"id": "v0", "name": "v0 by Vercel", "adapter": "web_crawlee", "url": "https://v0.dev", "category": "ai_ui_builder", "tags": ["ai-ui", "nextjs", "shadcn"], "max_pages": 4, "priority": 270},
+    {"id": "lovable", "name": "Lovable", "adapter": "web_crawlee", "url": "https://lovable.dev", "category": "ai_ui_builder", "tags": ["ai-builder", "full-stack", "prompt-to-app"], "max_pages": 4, "priority": 280},
+    {"id": "bolt-new", "name": "Bolt.new", "adapter": "web_crawlee", "url": "https://bolt.new", "category": "ai_ui_builder", "tags": ["ai-builder", "hosted-ide", "prompt-to-app"], "max_pages": 4, "priority": 290},
+    {"id": "google-stitch", "name": "Google Stitch", "adapter": "web_crawlee", "url": "https://stitch.withgoogle.com", "category": "ai_ui_builder", "tags": ["ai-design", "figma", "ui-generation"], "max_pages": 4, "priority": 300},
+    {"id": "magic-patterns", "name": "Magic Patterns", "adapter": "web_crawlee", "url": "https://www.magicpatterns.com", "category": "ai_ui_builder", "tags": ["ai-design", "frontend", "components"], "max_pages": 4, "priority": 310},
+
+    {"id": "landinghero-ai-library", "name": "LandingHero AI Library", "adapter": "web_crawlee", "url": "https://www.landinghero.ai/library", "category": "prompt_library", "tags": ["prompts", "ui", "landing"], "max_pages": 4, "priority": 320},
+    {"id": "0xminds-ui-prompts", "name": "0xMinds UI Prompts", "adapter": "web_crawlee", "url": "https://0xminds.com/blog/guides/ai-prompt-templates-complete-collection", "category": "prompt_library", "tags": ["prompts", "ui", "templates"], "max_pages": 4, "priority": 330},
+    {"id": "promptden", "name": "PromptDen", "adapter": "web_crawlee", "url": "https://promptden.com", "category": "prompt_library", "tags": ["prompts", "developer", "ui-ux"], "max_pages": 4, "priority": 340},
+    {"id": "aiprm", "name": "AIPRM", "adapter": "web_crawlee", "url": "https://www.aiprm.com", "category": "prompt_library", "tags": ["prompts", "chatgpt", "workflow"], "max_pages": 4, "priority": 350},
+    {"id": "prompthub", "name": "PromptHub", "adapter": "web_crawlee", "url": "https://www.prompthub.us", "category": "prompt_library", "tags": ["prompts", "teams", "reuse"], "max_pages": 4, "priority": 360},
+    {"id": "buildfastwithai-ui-designer", "name": "Build Fast with AI UI Designer", "adapter": "web_crawlee", "url": "https://www.buildfastwithai.com/tools/prompt-library/ui-designer", "category": "prompt_library", "tags": ["prompts", "ui-design", "prototyping"], "max_pages": 4, "priority": 370},
+
+    {"id": "reddit-prompt-engineering", "name": "Reddit Prompt Engineering", "adapter": "reddit_api", "url": "https://www.reddit.com/r/PromptEngineering", "category": "prompt_library", "tags": ["reddit", "prompts", "community"], "enabled": false, "max_pages": 10, "priority": 900, "params": {"subreddit": "PromptEngineering", "query": "UI prompt OR prompt library", "sort": "new", "limit": 10}, "notes": "Disabled until Reddit API credentials are configured."}
+  ]
+}

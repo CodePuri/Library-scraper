@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.env
+venv/
+.venv/
+.DS_Store
+
+# Storage (user data - not committed)
+storage/data/*.json
+storage/data/prompt_library/
+storage/key_value_stores/
+storage/request_queues/
+
+# Dev tools
+.superpowers/brainstorm/*/state/
+.claude/worktrees/
+.claude/settings.local.json
